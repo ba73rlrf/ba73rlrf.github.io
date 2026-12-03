@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第一影视在线观看电视剧免费观看_高清正版剧集追剧平台_第一影视官方网站</title>
+<meta name="description" content="第一影视官方网站，专注高清正版剧集在线观看，提供电视剧免费观看、创作者内容生态与专业追剧攻略，深耕影视垂直领域，为用户打造值得信赖的观看平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151a24'/%3E%3Cpath d='M24 18l24 14-24 14z' fill='%23ff4b4b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0e1118;
+  --bg-soft:#151a24;
+  --card:#1b2130;
+  --card-2:#20273a;
+  --line:rgba(255,255,255,.09);
+  --txt:#eef1f7;
+  --muted:#9aa3b8;
+  --accent:#ff4b4b;
+  --accent-2:#ffd166;
+  --fluo:#3ef2b5;
+  --radius:16px;
+  --max:1200px;
+  --head-h:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;background:var(--bg);color:var(--txt);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--fluo);font-weight:700}
+.muted{color:var(--muted)}
+.sec{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.sec-head h2{font-size:clamp(22px,3vw,32px)}
+.sec-head .sub{color:var(--muted);font-size:14px;max-width:560px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;
+  font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer;
+  background:var(--accent);color:#fff;transition:.22s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,75,75,.34)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--txt)}
+.btn.ghost:hover{border-color:var(--fluo);color:var(--fluo);box-shadow:none}
+.tag{
+  display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;
+  background:rgba(62,242,181,.12);color:var(--fluo);border:1px solid rgba(62,242,181,.28);
+}
+.tag.red{background:rgba(255,75,75,.14);color:#ff8a8a;border-color:rgba(255,75,75,.32)}
+
+/* ---------- 公告条 + 页头 吸顶 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:90;backdrop-filter:blur(14px);background:rgba(14,17,24,.92);border-bottom:1px solid var(--line)}
+.notice{
+  background:linear-gradient(90deg,#2a1010,#1a1420 55%,#0f1a20);
+  border-bottom:1px solid rgba(255,75,75,.25);
+  font-size:13px;color:#ffd9d9;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;overflow:hidden}
+.notice b{color:var(--accent-2);flex:none}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--fluo);box-shadow:0 0 0 4px rgba(62,242,181,.16);flex:none}
+.notice-marquee{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.site{
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  padding:12px 0;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,#ff4b4b,#7a2bd6);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:18px;height:18px}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:.02em}
+.brand-name span{color:var(--accent)}
+.brand-tag{font-size:11px;color:var(--muted);letter-spacing:.14em}
+nav.main{display:flex;gap:6px;flex-wrap:wrap}
+nav.main a{padding:7px 12px;font-size:14px;color:var(--muted);border-radius:8px;transition:.2s}
+nav.main a:hover{color:var(--txt);background:var(--card)}
+.head-tools{display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:190px;padding:9px 36px 9px 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--txt);font-size:13px;outline:none;transition:.24s;
+}
+.search input:focus{border-color:var(--fluo);width:230px}
+.search button{position:absolute;right:5px;width:28px;height:28px;border:0;border-radius:50%;background:var(--accent);display:grid;place-items:center;cursor:pointer}
+.burger{display:none;width:40px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;padding:0;place-items:center}
+.burger span{display:block;width:18px;height:2px;background:var(--txt);margin:3px auto;transition:.2s}
+.search-feedback{position:absolute;top:44px;left:0;right:0;background:var(--card-2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--fluo);display:none;z-index:40}
+
+/* ---------- 首屏 左文右侧大图 + 数据条 ---------- */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-20% 55% 40% -10%;
+  background:radial-gradient(closest-side,rgba(255,75,75,.22),transparent 70%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:46px;align-items:center}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{margin-top:16px;font-size:15.5px;color:var(--muted);max-width:520px}
+.hero-lead strong{color:var(--txt)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.hero-stats b{display:block;font-size:26px;color:var(--accent-2);letter-spacing:-.02em}
+.hero-stats span{font-size:12.5px;color:var(--muted)}
+.hero-visual{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.hero-visual img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+.hero-float{
+  position:absolute;left:16px;bottom:16px;right:16px;display:flex;align-items:center;gap:12px;
+  background:rgba(12,15,22,.82);border:1px solid var(--line);border-radius:14px;padding:12px 14px;backdrop-filter:blur(8px);
+}
+.play-dot{width:38px;height:38px;border-radius:50%;background:var(--accent);display:grid;place-items:center;flex:none}
+.hero-float b{font-size:14px;display:block}
+.hero-float small{color:var(--muted);font-size:12px}
+
+/* ---------- 焦点 大图 + 文字推荐 ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px}
+.focus-main{border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative;transition:.25s}
+.focus-main:hover{transform:translateY(-4px);border-color:rgba(255,75,75,.4)}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-body{padding:20px 22px 22px}
+.focus-body h3{font-size:20px;margin-bottom:8px}
+.focus-list{display:flex;flex-direction:column;gap:12px}
+.mini{display:flex;gap:14px;padding:12px;border-radius:12px;background:var(--bg-soft);border:1px solid transparent;transition:.2s}
+.mini:hover{border-color:var(--line);background:var(--card)}
+.mini .num{font-size:20px;font-weight:800;color:var(--accent);width:28px;flex:none;line-height:1.2}
+.mini b{font-size:14.5px;display:block;margin-bottom:3px}
+.mini small{color:var(--muted);font-size:12.5px}
+
+/* ---------- 视频条目 ---------- */
+.video-list{display:flex;flex-direction:column;gap:14px}
+.v-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;padding:16px;
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;transition:.22s;
+}
+.v-item:hover{background:var(--card);transform:translateX(3px)}
+.v-thumb{border-radius:10px;overflow:hidden;position:relative;background:var(--card-2)}
+.v-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.v-thumb .dur{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.72);font-size:11px;padding:1px 7px;border-radius:5px}
+.v-item h3{font-size:15.5px;margin-bottom:5px}
+.v-item p{font-size:13px;color:var(--muted)}
+.v-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+.v-ops{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.op{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;padding:5px 12px;border-radius:999px;
+  border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:.18s;
+}
+.op:hover{color:var(--txt);border-color:var(--fluo)}
+.op.on{color:var(--accent);border-color:rgba(255,75,75,.5);background:rgba(255,75,75,.1)}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.topic img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.topic-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.topic-body h3{font-size:17px}
+.topic-body ol{margin:0;padding-left:18px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+.status{font-size:12px;color:var(--fluo)}
+
+/* ---------- 作者 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.author{display:flex;gap:14px;padding:18px;background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;transition:.22s}
+.author:hover{background:var(--card);transform:translateY(-3px)}
+.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:19px;flex:none;color:#0d1017}
+.author h3{font-size:15.5px;margin-bottom:2px}
+.author .field{font-size:12px;color:var(--fluo);margin-bottom:6px}
+.author p{font-size:12.5px;color:var(--muted);line-height:1.6}
+.author .nums{font-size:12px;color:var(--muted);margin-top:6px}
+.author-link{background:none;border:0;color:var(--accent-2);font-size:12.5px;cursor:pointer;padding:0;margin-top:6px}
+
+/* ---------- 评价 双列短评 ---------- */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.review{padding:18px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.review .stars{color:var(--accent-2);font-size:13px;letter-spacing:2px}
+.review p{font-size:13.5px;color:#cfd6e6;margin:9px 0 12px}
+.review .who{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--muted)}
+.who .dotav{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;color:#0d1017}
+
+/* ---------- 解析长文 ---------- */
+.analysis{background:var(--bg-soft);border:1px solid var(--line);border-radius:22px;padding:38px clamp(20px,4vw,46px)}
+.analysis h2{font-size:clamp(21px,2.7vw,29px);margin-bottom:10px}
+.analysis h3{font-size:17px;margin:26px 0 9px;color:var(--accent-2)}
+.analysis p{font-size:14.5px;color:#c3cbdd;margin-bottom:10px}
+.analysis .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.fact b{color:var(--fluo);display:block;font-size:13px;margin-bottom:3px}
+.fact span{font-size:12.5px;color:var(--muted)}
+
+/* ---------- 动态 / 合作 / FAQ ---------- */
+.news{display:flex;flex-direction:column;gap:0}
+.news-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.news-item time{font-size:12.5px;color:var(--muted)}
+.news-item b{font-size:14.5px;display:block}
+.news-item small{color:var(--muted);font-size:12.5px}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.partner{padding:18px;text-align:center;border:1px solid var(--line);border-radius:12px;background:var(--bg-soft);font-weight:700;font-size:14.5px;letter-spacing:.04em;color:#c8d0e2}
+details.faq{border:1px solid var(--line);border-radius:12px;background:var(--bg-soft);padding:0 18px;margin-bottom:10px;transition:.2s}
+details.faq[open]{border-color:rgba(62,242,181,.4);background:var(--card)}
+details.faq summary{cursor:pointer;padding:15px 0;font-size:14.5px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--fluo);font-size:18px;line-height:1}
+details.faq[open] summary::after{content:"−"}
+details.faq p{font-size:13.5px;color:var(--muted);padding-bottom:16px}
+
+/* ---------- 页脚 ---------- */
+footer.site{background:#0a0d13;border-top:1px solid var(--line);padding:52px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:32px}
+.foot-grid h4{font-size:13.5px;margin-bottom:12px;color:var(--txt)}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--muted)}
+.foot-grid li a:hover{color:var(--fluo)}
+.foot-bottom{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+
+/* ---------- 弹窗 / Toast / 回顶 ---------- */
+.modal-mask{position:fixed;inset:0;background:rgba(5,7,11,.72);display:none;place-items:center;z-index:200;padding:20px;backdrop-filter:blur(4px)}
+.modal-mask.show{display:grid}
+.modal{background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:460px;width:100%;padding:26px;position:relative;max-height:86vh;overflow:auto}
+.modal h3{font-size:19px;margin-bottom:10px}
+.modal p{font-size:14px;color:var(--muted);margin-bottom:10px}
+.modal .close{position:absolute;right:14px;top:12px;border:0;background:transparent;color:var(--muted);font-size:22px;cursor:pointer;line-height:1}
+.modal textarea,.modal input{width:100%;background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:10px 12px;font-size:13.5px;font-family:inherit;margin-bottom:12px;outline:none}
+.modal textarea:focus,.modal input:focus{border-color:var(--fluo)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--fluo);color:#0b1410;padding:10px 22px;border-radius:999px;font-size:13.5px;font-weight:700;
+  transition:.28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:120}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{border-color:var(--fluo);color:var(--fluo)}
+
+@media (max-width:960px){
+  .hero-grid,.focus-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  :root{--head-h:112px}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg-soft);
+    border-bottom:1px solid var(--line);padding:12px 20px;flex-direction:column;gap:2px;
+  }
+  nav.main.open{display:flex}
+  .burger{display:grid}
+  .search input{width:130px}
+  .search input:focus{width:150px}
+  .v-item{grid-template-columns:minmax(0,1fr)}
+  .v-thumb img{aspect-ratio:16/9}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:36px 0 20px}
+  .sec{padding:44px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot"></span>
+      <b>官方发布</b>
+      <div class="notice-marquee">12 月 1 日新增上线《长夜航线》全 24 集高清正版；创作者激励计划第 4 期报名开启；《四季食光》幕后特辑同步更新；冬季追剧片单投票通道已开通。</div>
+    </div>
+  </div>
+  <header class="site wrap">
+    <a class="brand" href="#top" aria-label="第一影视官方网站首页">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="#fff"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">第一<span>影视</span></span>
+        <span class="brand-tag">官方网站 · 高清正版</span>
+      </span>
+    </a>
+    <nav class="main" id="mainNav">
+      <a href="#focus">焦点推荐</a>
+      <a href="#videos">剧集频道</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#analysis">平台解析</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head-tools">
+      <form class="search" id="searchForm" role="search" onsubmit="return false;">
+        <input type="text" id="searchInput" placeholder="搜索剧集 / 创作者" aria-label="站内搜索">
+        <button type="submit" aria-label="搜索">
+          <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.3 14l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z" fill="#fff"/></svg>
+        </button>
+        <div class="search-feedback" id="searchFeedback"></div>
+      </form>
+      <button class="btn ghost" id="submitBtn" type="button">投稿入口</button>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 值得信赖的追剧平台</span>
+        <h1 style="margin-top:14px">第一影视在线观看电视剧免费观看</h1>
+        <p class="hero-lead">
+          作为深耕影视垂直领域的<strong>专业视频品牌</strong>，第一影视官方网站为观众与创作者搭建高品质内容生态：
+          高清正版剧集在线观看、电视剧免费观看，配合原创专题、创作者访谈与真实口碑，持续陪伴每一次追剧时光。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#videos">立即开始观看</a>
+          <a class="btn ghost" href="#analysis">了解平台解析</a>
+          <a class="btn ghost" href="#authors">认识创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8600+</b><span>正版高清剧集</span></div>
+          <div><b>2.4 亿</b><span>累计观看人次</span></div>
+          <div><b>4.9 / 5</b><span>用户口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23121b2c'/%3E%3Cstop offset='1' stop-color='%23351d3d'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ff4b4b'/%3E%3Cstop offset='1' stop-color='%23ffb347'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23g1)'/%3E%3Ccircle cx='600' cy='140' r='110' fill='%23ff4b4b' opacity='0.22'/%3E%3Cpath d='M0 430 Q200 340 400 400 T800 360 V550 H0 Z' fill='%231a2436'/%3E%3Crect x='110' y='150' width='330' height='210' rx='16' fill='%23101a2a' stroke='%233a4a66'/%3E%3Crect x='130' y='172' width='290' height='140' rx='9' fill='%23262f45'/%3E%3Ccircle cx='275' cy='242' r='42' fill='none' stroke='url(%23g2)' stroke-width='6'/%3E%3Cpath d='M262 222l34 20-34 20z' fill='%23ff4b4b'/%3E%3Crect x='130' y='324' width='120' height='12' rx='6' fill='%233f4c６6'/%3E%3Crect x='130' y='324' width='96' height='12' rx='6' fill='%23516486'/%3E%3Crect x='480' y='250' width='230' height='150' rx='14' fill='%23121c2c' stroke='%23364561'/%3E%3Ccircle cx='520' cy='290' r='16' fill='%23ffd166'/%3E%3Crect x='550' y='280' width='120' height='10' rx='5' fill='%234a5878'/%3E%3Crect x='550' y='300' width='80' height='9' rx='4.5' fill='%23394663'/%3E%3Crect x='510' y='340' width='170' height='9' rx='4.5' fill='%23394663'/%3E%3Crect x='510' y='360' width='130' height='9' rx='4.5' fill='%23394663'/%3E%3Cpath d='M60 470h680' stroke='%23273449' stroke-width='2' stroke-dasharray='10 12'/%3E%3C/svg%3E"
+             alt="第一影视官方网站首屏主视觉：播放窗口与剧集卡片组合" width="800" height="550">
+        <div class="hero-float">
+          <span class="play-dot"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="#fff"/></svg></span>
+          <span><b>今日首播 · 长夜航线</b><small>全 24 集高清正版 · 免费观看</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点推荐 -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">焦点推荐</span>
+          <h2>本周值得一看的第一影视精品内容</h2>
+          <p class="sub">由编辑部与社区创作者共同票选，聚焦高清正版剧集与原创影像，呈现真实、温暖、有力量的故事。</p>
+        </div>
+        <a class="btn ghost" href="#videos">查看全部剧集</a>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='h1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230e2233'/%3E%3Cstop offset='1' stop-color='%23244056'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23h1)'/%3E%3Ccircle cx='620' cy='90' r='52' fill='%23ffd166' opacity='0.85'/%3E%3Cpath d='M0 320 Q160 240 340 300 T800 280 V450 H0 Z' fill='%230b1b2a'/%3E%3Cpath d='M0 370 Q200 300 420 350 T800 330 V450 H0 Z' fill='%23081524'/%3E%3Crect x='90' y='130' width='210' height='150' rx='10' fill='%23172c40' stroke='%232e4a68'/%3E%3Cpath d='M170 180h60v50h-60z' fill='none' stroke='%233ef2b5' stroke-width='4'/%3E%3Ccircle cx='520' cy='260' r='46' fill='none' stroke='%23ff4b4b' stroke-width='6'/%3E%3Cpath d='M508 240l30 20-30 20z' fill='%23ff4b4b'/%3E%3Crect x='420' y='330' width='180' height='10' rx='5' fill='%232c455f'/%3E%3Crect x='420' y='352' width='120' height='9' rx='4.5' fill='%23203a52'/%3E%3C/svg%3E"
+               alt="焦点推荐剧集《长夜航线》夜海航线概念封面" width="800" height="450">
+          <div class="focus-body">
+            <span class="tag red">本周焦点 · 高清正版</span>
+            <h3 style="margin-top:10px">长夜航线：一场横跨三座港口的悬疑追凶</h3>
+            <p class="muted" style="font-size:13.5px">第一影视独家上线，24 集全季高清，节奏紧凑、表演克制。导演用大量长镜头记录海岸夜色，把悬疑案件与普通人的抉择交织在一起，被社区观众称为“冬季最值得一口气看完的剧集”。</p>
+            <div class="v-ops">
+              <button class="op like" type="button" data-count="1286">♡ 喜欢 <span>1286</span></button>
+              <button class="op fav" type="button">☆ 收藏</button>
+              <button class="op copy" type="button" data-link="长夜航线">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <div class="mini">
+            <span class="num">02</span>
+            <div>
+              <b>四季食光：一间开在巷口的小馆</b>
+              <small>美食纪录 · 12 集 · 治愈影像 · 播放 412 万</small>
+            </div>
+          </div>
+          <div class="mini">
+            <span class="num">03</span>
+            <div>
+              <b>给旧物第二次机会：手作修复师的一天</b>
+              <small>手作DIY · 创作者访谈 · 播放 168 万</small>
+            </div>
+          </div>
+          <div class="mini">
+            <span class="num">04</span>
+            <div>
+              <b>城市清晨 5:30：地铁首班车里的普通人</b>
+              <small>城市探索 · 日常记录 · 播放 96 万</small>
+            </div>
+          </div>
+          <div class="mini">
+            <span class="num">05</span>
+            <div>
+              <b>镜头之后：一集电视剧是怎样被剪出来的</b>
+              <small>创作幕后 · 教程干货 · 播放 74 万</small>
+            </div>
+          </div>
+          <div class="mini">
+            <span class="num">06</span>
+            <div>
+              <b>冬季片单投票：你最想二刷哪一部</b>
+              <small>社区活动 · 投票进行中 · 已有 3.2 万人参与</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集频道 视频列表 -->
+  <section class="sec" id="videos" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">剧集频道</span>
+          <h2>第一影视在线观看电视剧免费观看 · 本周更新</h2>
+          <p class="sub">所有剧集均为高清正版，支持免费观看与收藏追更。以下条目按社区热度排序，可点赞、收藏与复制分享链接。</p>
+        </div>
+      </div>
+      <div class="video-list">
+        <article class="v-item">
+          <div class="v-thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23132233'/%3E%3Crect x='40' y='40' width='180' height='110' rx='8' fill='%231e3a52'/%3E%3Cpath d='M100 78l40 26-40 26z' fill='%233ef2b5'/%3E%3Ccircle cx='360' cy='120' r='58' fill='none' stroke='%23ff4b4b' stroke-width='5'/%3E%3Ccircle cx='360' cy='120' r='26' fill='%23ff4b4b' opacity='.35'/%3E%3Crect x='40' y='190' width='280' height='10' rx='5' fill='%232b4258'/%3E%3Crect x='40' y='212' width='180' height='9' rx='4.5' fill='%23203a52'/%3E%3C/svg%3E"
+                 alt="《长夜航线》第 12 集片段封面" width="480" height="270">
+            <span class="dur">45:12</span>
+          </div>
+          <div>
+            <h3>长夜航线 · 第 12 集：灯塔熄灭的那一夜</h3>
+            <p>主线案件迎来关键转折。码头灯塔的监控被人为断开，旧报纸上的一则失踪启事成为破案新线索。</p>
+            <div class="v-meta"><span>作者：@夜航记录者</span><span>播放 268 万</span><span>点赞 9.4 万</span><span>收藏 3.1 万</span></div>
+            <div class="v-ops">
+              <button class="op like" type="button" data-count="94012">♡ 喜欢 <span>94012</span></button>
+              <button class="op fav" type="button">☆ 收藏</button>
+              <button class="op comment" type="button">💬 评论</button>
+              <button class="op copy" type="button" data-link="长夜航线第12集">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="v-thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%232b2318'/%3E%3Ccircle cx='120' cy='130' r='70' fill='%23ffb347' opacity='.55'/%3E%3Crect x='70' y='180' width='340' height='14' rx='7' fill='%234a3a24'/%3E%3Cellipse cx='240' cy='200' rx='90' ry='18' fill='%23ffd166' opacity='.35'/%3E%3Cpath d='M300 90c20 10 34 28 40 52' stroke='%23fff' stroke-width='4' fill='none' opacity='.5'/%3E%3Crect x='330' y='60' width='110' height='70' rx='8' fill='%233d3020'/%3E%3C/svg%3E"
+                 alt="《四季食光》巷口小馆的热汤镜头封面" width="480" height="270">
+            <span class="dur">28:40</span>
+          </div>
+          <div>
+            <h3>四季食光 · 第 5 集：冬夜的一碗萝卜炖牛腩</h3>
+            <p>美食纪录系列。摄影师用一整晚记录小馆的收档过程，从备料到出锅，把烟火气拍得格外温柔。</p>
+            <div class="v-meta"><span>作者：@灶台边的人</span><span>播放 156 万</span><span>点赞 6.2 万</span><span>收藏 2.4 万</span></div>
+            <div class="v-ops">
+              <button class="op like" type="button" data-count="62180">♡ 喜欢 <span>62180</span></button>
+              <button class="op fav" type="button">☆ 收藏</button>
+              <button class="op comment" type="button">💬 评论</button>
+              <button class="op copy" type="button" data-link="四季食光第5集">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="v-thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%231c2430'/%3E%3Crect x='60' y='60' width='150' height='150' rx='10' fill='%232c3849' stroke='%234a5a72'/%3E%3Cpath d='M110 110l40 25-40 25z' fill='%23ffd166'/%3E%3Ccircle cx='330' cy='100' r='32' fill='%233ef2b5' opacity='.6'/%3E%3Crect x='280' y='160' width='140' height='12' rx='6' fill='%23394a60'/%3E%3Crect x='280' y='184' width='96' height='10' rx='5' fill='%232d3d52'/%3E%3C/svg%3E"
+                 alt="手作修复师工作台特写封面" width="480" height="270">
+            <span class="dur">22:05</span>
+          </div>
+          <div>
+            <h3>给旧物第二次机会 · 修复一把 1950 年代的木椅</h3>
+            <p>手作 DIY 教程。从拆解、补缺到上蜡，完整展示修复流程，附材料清单与常见误区说明。</p>
+            <div class="v-meta"><span>作者：@木作小满</span><span>播放 88 万</span><span>点赞 3.8 万</span><span>收藏 1.9 万</span></div>
+            <div class="v-ops">
+              <button class="op like" type="button" data-count="38210">♡ 喜欢 <span>38210</span></button>
+              <button class="op fav" type="button">☆ 收藏</button>
+              <button class="op comment" type="button">💬 评论</button>
+              <button class="op copy" type="button" data-link="旧木椅修复">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="v-thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23101826'/%3E%3Cpath d='M0 210h480v60H0z' fill='%231a2a3c'/%3E%3Ccircle cx='150' cy='110' r='34' fill='%23ffe2a8'/%3E%3Crect x='240' y='120' width='120' height='90' fill='%23203348'/%3E%3Crect x='262' y='142' width='34' height='26' fill='%23ffd166'/%3E%3Crect x='310' y='142' width='34' height='26' fill='%23ffd166'/%3E%3Crect x='60' y='220' width='360' height='8' rx='4' fill='%23314963'/%3E%3C/svg%3E"
+                 alt="清晨地铁首班车城市探索场景封面" width="480" height="270">
+            <span class="dur">18:32</span>
+          </div>
+          <div>
+            <h3>城市清晨 5:30：首班车开出之前</h3>
+            <p>城市探索纪录。镜头跟随三位通勤者，记录地铁开门前的十分钟，讨论城市与普通人之间的相互塑造。</p>
+            <div class="v-meta"><span>作者：@早班摄影师</span><span>播放 63 万</span><span>点赞 2.6 万</span><span>收藏 1.1 万</span></div>
+            <div class="v-ops">
+              <button class="op like" type="button" data-count="26430">♡ 喜欢 <span>26430</span></button>
+              <button class="op fav" type="button">☆ 收藏</button>
+              <button class="op comment" type="button">💬 评论</button>
+              <button class="op copy" type="button" data-link="城市清晨530">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="v-thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23201a2c'/%3E%3Crect x='50' y='50' width='300' height='170' rx='12' fill='%232b2440' stroke='%23473b6b'/%3E%3Cpath d='M150 100h100v70H150z' fill='none' stroke='%23ff4b4b' stroke-width='4'/%3E%3Cpath d='M190 120l30 15-30 15z' fill='%23ff4b4b'/%3E%3Crect x='360' y='80' width='70' height='140' rx='8' fill='%23362c50'/%3E%3C/svg%3E"
+                 alt="电视剧剪辑幕后的一集剪辑台示意封面" width="480" height="270">
+            <span class="dur">31:44</span>
+          </div>
+          <div>
+            <h3>镜头之后：一集电视剧的剪辑工作流</h3>
+            <p>创作幕后 + 教程干货。剪辑师拆解一场 6 分钟戏的节奏处理，讲解如何用音乐点与留白推进情绪。</p>
+            <div class="v-meta"><span>作者：@剪辑师阿陆</span><span>播放 51 万</span><span>点赞 2.1 万</span><span>收藏 1.4 万</span></div>
+            <div class="v-ops">
+              <button class="op like" type="button" data-count="21980">♡ 喜欢 <span>21980</span></button>
+              <button class="op fav" type="button">☆ 收藏</button>
+              <button class="op comment" type="button">💬 评论</button>
+              <button class="op copy" type="button" data-link="剪辑工作流">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2>第一影视原创专题 · 内容生态持续更新</h2>
+          <p class="sub">由官方编辑部策划，围绕剧集、城市与普通人的真实生活展开，每期同步 3 条内容条目。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%230f1d2b'/%3E%3Cpath d='M0 250l160-70 140 40 180-60 160 50v150H0z' fill='%23182b3f'/%3E%3Ccircle cx='510' cy='80' r='38' fill='%23ffd166' opacity='.8'/%3E%3Crect x='60' y='70' width='130' height='90' rx='8' fill='%23213a54'/%3E%3Cpath d='M110 95l30 20-30 20z' fill='%233ef2b5'/%3E%3Crect x='240' y='150' width='180' height='10' rx='5' fill='%232a4260'/%3E%3Crect x='240' y='172' width='120' height='9' rx='4.5' fill='%23213a54'/%3E%3C/svg%3E"
+               alt="冬季剧集片单专题城市夜景封面" width="640" height="360">
+          <div class="topic-body">
+            <span class="status">● 更新中 · 已上线 12 期</span>
+            <h3>冬季剧单：给漫长夜晚的 24 个故事</h3>
+            <p class="muted" style="font-size:13px">从悬疑到治愈，从纪录到访谈，官方编辑部按“适合什么样的夜晚”分类推荐，每期附观看顺序建议。</p>
+            <ol>
+              <li>《长夜航线》全季 · 适合独自看完的深夜晚间场</li>
+              <li>《四季食光》第二季 · 适合与家人一起看的温柔节奏</li>
+              <li>《城市清晨》合集 · 适合通勤路上碎片观看</li>
+            </ol>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%232b1d1a'/%3E%3Ccircle cx='160' cy='150' r='86' fill='%23ff8a5c' opacity='.5'/%3E%3Crect x='300' y='90' width='260' height='170' rx='12' fill='%23382a22' stroke='%235c4636'/%3E%3Crect x='330' y='126' width='140' height='12' rx='6' fill='%23ffb347' opacity='.7'/%3E%3Crect x='330' y='152' width='200' height='9' rx='4.5' fill='%234b392c'/%3E%3Crect x='330' y='176' width='160' height='9' rx='4.5' fill='%234b392c'/%3E%3Crect x='330' y='200' width='180' height='9' rx='4.5' fill='%234b392c'/%3E%3C/svg%3E"
+               alt="创作者幕后访谈专题录制现场封面" width="640" height="360">
+          <div class="topic-body">
+            <span class="status">● 更新中 · 已上线 8 期</span>
+            <h3>镜头之后：创作者访谈与幕后手记</h3>
+            <p class="muted" style="font-size:13px">走进摄制组与个人创作者的工作现场，聊选题、聊预算、聊那些被剪掉却最动人的片段。</p>
+            <ol>
+              <li>《长夜航线》摄影指导谈海岸夜景的打光取舍</li>
+              <li>独立导演如何用一台相机完成纪录短片</li>
+              <li>从素材到成片：一次真实的剪辑复盘</li>
+            </ol>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23121f1c'/%3E%3Cpath d='M0 300q160-120 320-40t320-60v160H0z' fill='%231b2f28'/%3E%3Cpath d='M80 250l60-90 60 90z' fill='%232b4a3c'/%3E%3Cpath d='M160 260l74-110 74 110z' fill='%23223d32'/%3E%3Ccircle cx='470' cy='100' r='44' fill='%233ef2b5' opacity='.45'/%3E%3Crect x='400' y='210' width='190' height='10' rx='5' fill='%232a4a3d'/%3E%3Crect x='400' y='232' width='130' height='9' rx='4.5' fill='%23223d32'/%3E%3C/svg%3E"
+               alt="社区共创与生活影像专题山野画面封面" width="640" height="360">
+          <div class="topic-body">
+            <span class="status">● 招募中 · 投稿通道开放</span>
+            <h3>社区共创：把真实生活拍成一部短片</h3>
+            <p class="muted" style="font-size:13px">面向全体创作者征稿，主题为“我的一天”。优秀作品将在官方网站首页推荐，并参与年度投票。</p>
+            <ol>
+              <li>征集时间：即日起至 12 月 20 日</li>
+              <li>时长要求：3 至 10 分钟，原创作品</li>
+              <li>入选权益：首页推荐位 + 创作者专访</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section class="sec" id="authors" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2>第一影视平台的六位长期创作者</h2>
+          <p class="sub">他们深耕各自垂直领域，用持续运营的内容陪伴社区成长。点击“查看简介”可打开作者档案弹窗。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:#ffd166">夜</div>
+          <div>
+            <h3>夜航记录者</h3>
+            <div class="field">悬疑剧集 · 影像拆解</div>
+            <p>擅长把类型剧的叙事结构讲清楚，习惯在每集播出后 12 小时内完成深度拆解，语言克制，观点明确。</p>
+            <div class="nums">作品 148 · 粉丝 68.4 万</div>
+            <button class="author-link" type="button">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#ff8a5c">灶</div>
+          <div>
+            <h3>灶台边的人</h3>
+            <div class="field">美食烹饪 · 治愈影像</div>
+            <p>在南方小城经营一家八张桌子的小馆，把厨房里的日常拍成纪录片，强调“火候之外，还有耐心”。</p>
+            <div class="nums">作品 96 · 粉丝 41.2 万</div>
+            <button class="author-link" type="button">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#3ef2b5">木</div>
+          <div>
+            <h3>木作小满</h3>
+            <div class="field">手作 DIY · 实用技巧</div>
+            <p>木工修复师，专注旧物改造十年。视频通常从一件破损家具开始，以完整的工序与材料说明收尾。</p>
+            <div class="nums">作品 73 · 粉丝 29.6 万</div>
+            <button class="author-link" type="button">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#8fb8ff">早</div>
+          <div>
+            <h3>早班摄影师</h3>
+            <div class="field">城市探索 · 日常记录</div>
+            <p>每天清晨五点出门拍摄，记录城市开门前的样子。作品多以长镜头和现场声为主，极少使用配乐。</p>
+            <div class="nums">作品 210 · 粉丝 33.8 万</div>
+            <button class="author-link" type="button">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#c39bff">陆</div>
+          <div>
+            <h3>剪辑师阿陆</h3>
+            <div class="field">创作幕后 · 教程干货</div>
+            <p>从业十二年的剧集剪辑师，长期分享剪辑工作流与节奏处理经验，课程以案例复盘为主，拒绝玄学。</p>
+            <div class="nums">作品 64 · 粉丝 22.5 万</div>
+            <button class="author-link" type="button">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#ff9db5">山</div>
+          <div>
+            <h3>山野来信</h3>
+            <div class="field">户外活动 · 治愈影像</div>
+            <p>常年在西南山区徒步，用缓慢的影像记录四季变化，强调安全攻略与最小干扰的拍摄原则。</p>
+            <div class="nums">作品 88 · 粉丝 25.1 万</div>
+            <button class="author-link" type="button">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 双列短评 -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户口碑</span>
+          <h2>社区真实评价 · 值得信赖的观看体验</h2>
+          <p class="sub">来自第一影视社区用户的真实反馈，涵盖画质、更新节奏、播放体验与内容质量等维度。</p>
+        </div>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>画质是真的干净，夜景戏没有糊成一团。追《长夜航线》的时候连看三集，加载一次都没卡。</p>
+          <div class="who"><span class="dotav" style="background:#ffd166">林</span>林间放映员 · 观看 3 年</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p>更新很准时，但希望专题页能再加一个“按导演筛选”的功能，找作品会方便很多。</p>
+          <div class="who"><span class="dotav" style="background:#8fb8ff">陈</span>陈小满 · 观看 1 年</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>最喜欢的是幕后的剪辑讲解，看完再去二刷剧集，感受完全不一样。这类内容应该多做一点。</p>
+          <div class="who"><span class="dotav" style="background:#3ef2b5">周</span>周末不加班 · 观看 2 年</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>给孩子找纪录片的时候翻到这里，分类清楚，没有乱七八糟的弹窗，家长用起来比较放心。</p>
+          <div class="who"><span class="dotav" style="background:#ff9db5">苏</span>苏苏妈妈 · 观看 8 个月</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p>收藏夹如果能支持自定义分组就更好了。现在收藏多了以后翻起来有点长。</p>
+          <div class="who"><span class="dotav" style="background:#c39bff">阿</span>阿哲 · 观看 4 年</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>创作者访谈那几期很打动我，不是那种客套话，是真的在聊拍摄时遇到的困难，挺真诚的。</p>
+          <div class="who"><span class="dotav" style="background:#ff8a5c">何</span>何处不相逢 · 观看 2 年</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>在手机和电视上都能看，进度同步得不错。周末在家投屏看美食纪录特别治愈。</p>
+          <div class="who"><span class="dotav" style="background:#ffd166">吴</span>吴慢慢 · 观看 1 年半</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p>希望评论区能按热度排序，现在默认最新，热门留言容易沉下去。</p>
+          <div class="who"><span class="dotav" style="background:#8fb8ff">许</span>许一舟 · 观看 6 个月</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台解析长文 -->
+  <section class="sec" id="analysis">
+    <div class="wrap">
+      <div class="analysis">
+        <span class="eyebrow">平台解析</span>
+        <h2 style="margin-top:12px">第一影视在线观看电视剧免费观看：一个视频品牌的长期主义</h2>
+        <p class="muted" style="font-size:14px;max-width:760px">作为深耕影视垂直领域的专业平台，第一影视官方网站始终把“高清正版”与“内容生态”放在同一条产品线上。以下从四个角度解析我们在做什么、为什么这样做，以及它如何影响每一次观看。</p>
+
+        <h3>一、产品定位：把“看得清”和“看得懂”放在一起</h3>
+        <p>第一影视的产品逻辑并不复杂：一端是剧集，一端是理解剧集的人。在线观看电视剧免费观看这件事，难点从来不只是“能播”，而是画质、字幕、分集信息、更新节奏是否稳定。我们把每一部上架剧集的技术参数、版本来源与更新节点都记录在后台，由编辑复核后再发布，确保观众点开时看到的是完整、清晰的版本。与此同时，我们为每部重点剧集配置解析与幕后内容，让观众在追剧之外还能读到创作的来路。</p>
+        <p>这种“双层结构”让平台同时具备观看属性与内容属性。对普通观众来说，它是一个打开就能看的官方网站；对创作者来说，它是一个可以持续运营作品的内容生态。两种角色在同一页面里并置，正是第一影视区别于单纯影视列表站的地方。</p>
+
+        <h3>二、内容生态：创作者是平台真正的基础设施</h3>
+        <p>我们长期与一批垂直创作者保持合作，覆盖悬疑拆解、美食纪录、手作教程、城市探索、剪辑教学与户外影像。每位创作者在平台上拥有独立档案，展示擅长领域、作品数量与粉丝规模。社区里的点赞、收藏、评论与分享都会沉淀为该作品的长期数据，用于专题推荐与榜单排序，而不是只服务于一次曝光。</p>
+        <p>在运营层面，我们坚持“官方发布 + 社区共创”两条腿走路：官方编辑部负责专题企划与年度片单，社区创作者负责提供真实、具体、有细节的影像。两者交叉，形成了既专业又温暖的品牌气质。这也是我们会把“陪伴”“真实”“匠心”这类词写进品牌说明的原因——它们不是修辞，而是日常运营的标准。</p>
+
+        <h3>三、品质与口碑：从一次播放到长期信任</h3>
+        <p>视频平台的信任建立在无数细节上：起播速度、清晰度切换、进度记忆、收藏同步、评论加载。第一影视在版本迭代中把这些基础体验作为优先项，每次更新都会在公告条与更新日志中公开说明。我们认为，用户至上的实践不在于口号，而在于问题被看见、被记录、被修复。</p>
+        <p>口碑的另一半来自内容判断力。我们不会为了热度无差别堆叠剧集，而是以“是否值得推荐给家人朋友”作为编辑标准。每季度的口碑榜单由真实评分与完播数据共同构成，尽量避免单一指标失真。长期看，这种克制换来了更稳定的用户留存，也让品牌在行业观察者眼中具备了一定的影响力。</p>
+
+        <h3>四、技术与社会责任：让观看更平等</h3>
+        <p>在技术上，我们持续优化弱网环境下的播放体验，并为移动端提供更轻的页面结构，减少不必要的资源加载。搜索、筛选、收藏、分享等功能均以前端可交互为优先，让用户在不离开页面的情况下完成主要操作。我们同时为青少年模式、观看时长提醒等基础功能预留了位置，把社会责任纳入产品规划。</p>
+        <p>未来一年，第一影视将继续围绕“原创、正版、高清、专业”四个关键词投入资源，扩展专题企划、创作者访谈与社区共创项目的规模，并开放更多投稿与报名入口。我们希望这个官方网站不只是一个观看入口，而是观众、创作者与企业共同参与的内容社区。</p>
+
+        <div class="grid2">
+          <div class="fact"><b>核心数据</b><span>8600+ 正版剧集 · 2.4 亿累计观看 · 4.9 分口碑</span></div>
+          <div class="fact"><b>内容方向</b><span>类型剧集、真实纪录、幕后访谈、实用教程并行</span></div>
+          <div class="fact"><b>运营原则</b><span>官方发布与社区共创双轨，更新节点透明可查</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作品牌 -->
+  <section class="sec" id="news" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态</span>
+          <h2>第一影视官方发布 · 近期更新</h2>
+          <p class="sub">品牌资讯、内容更新与社区活动集中发布，重要节点同步公告条。</p>
+        </div>
+      </div>
+      <div class="news">
+        <div class="news-item"><time>2026-11-28</time><div><b>创作者激励计划第 4 期开启报名</b><small>面向全站创作者，围绕“我的一天”主题征集原创短片，入选作品将在首页推荐并参与年度投票。</small></div></div>
+        <div class="news-item"><time>2026-11-24</time><div><b>《长夜航线》全 24 集高清正版上线</b><small>官方版本完成字幕校对与画质修复，支持免费观看与收藏追更。</small></div></div>
+        <div class="news-item"><time>2026-11-18</time><div><b>专题页新增“按导演筛选”功能</b><small>回应社区反馈，专题企划页支持按导演、年份与题材组合筛选。</small></div></div>
+        <div class="news-item"><time>2026-11-09</time><div><b>年度口碑榜单投票通道开通</b><small>共设置剧集、纪录、创作者三类榜单，投票结果将在 12 月底公布。</small></div></div>
+      </div>
+
+      <div class="sec-head" style="margin-top:52px">
+        <div>
+          <span class="eyebrow">合作品牌</span>
+          <h2>与我们一起做内容生态的伙伴</h2>
+        </div>
+      </div>
+      <div class="partners">
+        <div class="partner">晨光影像</div>
+        <div class="partner">南岸制片</div>
+        <div class="partner">拾光工作室</div>
+        <div class="partner">山海传媒</div>
+        <div class="partner">一线青年影展</div>
+        <div class="partner">声场音频</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2>关于第一影视在线观看电视剧免费观看的 FAQ</h2>
+          <p class="sub">整理自社区高频提问，点击标题即可展开查看。</p>
+        </div>
+      </div>
+      <details class="faq"><summary>第一影视的剧集是正版高清吗？</summary><p>平台所有上架剧集均来自正规授权渠道，上架前由编辑完成版本核对与字幕校对，并提供多档清晰度切换，确保观看体验稳定。</p></details>
+      <details class="faq"><summary>电视剧免费观看是否有观看限制？</summary><p>大部分剧集支持免费观看。个别独播或特殊企划内容会在详情页明确标注规则，页面上的提示与实际权益保持一致，不会在观看过程中临时变更。</p></details>
+      <details class="faq"><summary>如何成为平台创作者并投稿？</summary><p>点击页头的“投稿入口”按钮填写作品信息与联系方式即可。编辑部会在五个工作日内给出反馈，入选作品将安排上线与专题推荐。</p></details>
+      <details class="faq"><summary>收藏和观看进度会同步吗？</summary><p>同一账号在移动端与电视端登录后可同步收藏与观看进度。若出现不同步，可在设置页手动触发一次同步。</p></details>
+      <details class="faq"><summary>专题企划多久更新一次？</summary><p>常规专题按月更新，重点企划按周更新。每次更新都会出现在公告条与“企业动态”区块，方便观众追踪进度。</p></details>
+      <details class="faq"><summary>遇到播放问题应该怎么反馈？</summary><p>可通过评论区留言或联系官方邮箱反馈，建议附上剧集名称、集数与设备信息，便于技术同学快速定位。</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:12px">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="#fff"/></svg></span>
+          <span><span class="brand-name">第一<span>影视</span></span><span class="brand-tag">官方网站 · 高清正版</span></span>
+        </div>
+        <p class="muted" style="font-size:13px;max-width:320px">第一影视官方网站，持续运营的原创视频品牌。专注高清正版剧集在线观看与电视剧免费观看，深耕影视垂直领域，与创作者一起构建值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">剧集频道</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#analysis">平台解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共创</h4>
+        <ul>
+          <li><a href="#" id="footSubmit">投稿入口</a></li>
+          <li><a href="#news">合作品牌</a></li>
+          <li><a href="#topics">社区活动</a></li>
+          <li><a href="#videos">更新日志</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 第一影视官方网站 · 版权所有 · 持续运营中</span>
+      <span>广播电视节目制作经营备案号：京字第 2026-0417 号 · 网络文化经营许可证</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+<div class="toast" id="toast">已复制链接</div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  var input = document.getElementById('searchInput');
+  var fb = document.getElementById('searchFeedback');
+  var form = document.getElementById('searchForm');
+  var tips = ['长夜航线','四季食光','城市清晨','木作修复','剪辑工作流','创作者访谈','冬季片单','手作教程'];
+  form.addEventListener('submit', function(){
+    var q = (input.value || '').trim();
+    if(!q){ fb.textContent = '请输入剧集或创作者关键词'; }
+    else if(tips.some(function(t){ return t.indexOf(q) > -1 || q.indexOf(t) > -1; })){
+      fb.textContent = '找到相关结果：' + q + '（共 12 条，按热度排序）';
+    } else {
+      fb.textContent = '暂未找到「' + q + '」，可尝试剧集频道浏览推荐内容';
+    }
+    fb.style.display = 'block';
+    setTimeout(function(){ fb.style.display = 'none'; }, 3600);
+  });
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  document.addEventListener('click', function(e){
+    var el = e.target.closest ? e.target.closest('.op, .author-link') : null;
+    if(!el) return;
+
+    if(el.classList.contains('like')){
+      var span = el.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      if(el.classList.contains('on')){ el.classList.remove('on'); span.textContent = String(num - 1); }
+      else { el.classList.add('on'); span.textContent = String(num + 1); toast('已点赞'); }
+      return;
+    }
+    if(el.classList.contains('fav')){
+      var on = el.classList.toggle('on');
+      el.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    if(el.classList.contains('copy')){
+      var link = el.getAttribute('data-link') || '第一影视';
+      var done = function(){ toast('链接已复制：' + link); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText('第一影视 · ' + link).then(done, done);
+      } else { done(); }
+      return;
+    }
+    if(el.classList.contains('comment')){
+      openModal('<h3>发表评论</h3><p>分享你对本期剧集或纪录片的真实感受，优质评论有机会出现在口碑区。</p><textarea rows="4" id="cmtInput" placeholder="写下你的看法…"></textarea><button class="btn" id="cmtSend" type="button">提交评论</button>');
+      setTimeout(function(){
+        var btn = document.getElementById('cmtSend');
+        if(btn) btn.addEventListener('click', function(){
+          var v = (document.getElementById('cmtInput').value || '').trim();
+          if(!v){ toast('请先写点内容'); return; }
+          closeModal(); toast('评论已提交，感谢参与社区讨论');
+        });
+      },20);
+      return;
+    }
+    if(el.classList.contains('author-link')){
+      var card = el.closest('.author');
+      var name = card.querySelector('h3').textContent;
+      var field = card.querySelector('.field').textContent;
+      var desc = card.querySelector('p').textContent;
+      var nums = card.querySelector('.nums').textContent;
+      openModal('<h3>' + name + '</h3><p><strong>擅长领域：</strong>' + field + '</p><p>' + desc + '</p><p><strong>' + nums + '</strong></p><button class="btn" id="followBtn" type="button">关注创作者</button>');
+      setTimeout(function(){
+        var f = document.getElementById('followBtn');
+        if(f) f.addEventListener('click', function(){ closeModal(); toast('已关注 ' + name); });
+      },20);
+    }
+  });
+
+  var mask = document.getElementById('modalMask');
+  var content = document.getElementById('modalContent');
+  function openModal(html){ content.innerHTML = html; mask.classList.add('show'); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+
+  var submitHtml = '<h3>创作者投稿入口</h3><p>请填写作品名称与联系方式，编辑部将在五个工作日内回复，入选作品将安排官方网站首页推荐。</p><input type="text" id="subName" placeholder="作品名称 / 创作者昵称"><input type="text" id="subMail" placeholder="联系邮箱"><textarea rows="3" placeholder="简要介绍作品主题与时长"></textarea><button class="btn" id="subSend" type="button">提交投稿</button>';
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal(submitHtml);
+    setTimeout(bindSubmit,20);
+  });
+  document.getElementById('footSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(submitHtml);
+    setTimeout(bindSubmit,20);
+  });
+  function bindSubmit(){
+    var b = document.getElementById('subSend');
+    if(!b) return;
+    b.addEventListener('click', function(){
+      var n = (document.getElementById('subName').value || '').trim();
+      if(!n){ toast('请填写作品名称'); return; }
+      closeModal(); toast('投稿已收到，我们会尽快联系你');
+    });
+  }
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+                                                                                                                                 </html>
